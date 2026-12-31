@@ -12,7 +12,7 @@ test("greet throws an error for empty name", () => {
 });
 
 test("greet throws an error for spaces only", () => {
-	assert.throws(() => greet ("   "), {
+	assert.throws(() => greet("   "), {
 		message: "Name cannot be empty",
 	});
 });
