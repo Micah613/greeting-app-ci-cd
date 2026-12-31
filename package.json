@@ -1,25 +1,25 @@
 {
-  "name": "greeting-app-ci-cd",
-  "version": "1.0.0",
-  "description": "Simple Node.js app for SWE311 CI/CD lab",
-  "main": "index.js",
-  "scripts": {
-    "test": "node --test",
-    "lint": "biome lint ."
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Micah613/greeting-app-ci-cd.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/Micah613/greeting-app-ci-cd/issues"
-  },
-  "homepage": "https://github.com/Micah613/greeting-app-ci-cd#readme",
-  "devDependencies": {
-    "@biomejs/biome": "^2.6.12"
-  }
+	"name": "greeting-app-ci-cd",
+	"version": "1.0.0",
+	"description": "Simple Node.js app for SWE311 CI/CD lab",
+	"main": "index.js",
+	"scripts": {
+		"test": "node --test",
+		"lint": "biome check ."
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Micah613/greeting-app-ci-cd.git"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"type": "commonjs",
+	"bugs": {
+		"url": "https://github.com/Micah613/greeting-app-ci-cd/issues"
+	},
+	"homepage": "https://github.com/Micah613/greeting-app-ci-cd#readme",
+	"devDependencies": {
+		"@biomejs/biome": "^2.6.12"
+	}
 }
