@@ -10,3 +10,15 @@ test("greet throws an error for empty name", () => {
 		message: "Name cannot be empty",
 	});
 });
+
+test("greet throws an error for spaces only", () => {
+	assert.throws(() => greet ("   "), {
+		message: "Name cannot be empty",
+	});
+});
+
+test("greet throws an error for non-string input", () => {
+	assert.throws(() => greet(123), {
+		message: "Name must be a string",
+	});
+});
